@@ -9,7 +9,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run TruffleHog Secret Scanner
-        uses: "trufflesecurity/trufflehog@e63326d6545de8f425d93ce24078c6e68d83f70e" # v3.99.3
+        uses: "trufflesecurity/trufflehog@4ef51f69ca6347aaa76a5e64a87eac9c0c909f71" # v3.100.1
         with:
           path: "."
           fail: true
